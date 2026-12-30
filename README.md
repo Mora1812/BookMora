@@ -163,3 +163,10 @@ docker-compose down
 # Detener y eliminar volúmenes (⚠️ borra la base de datos)
 docker-compose down -v
 ```
+
+---
+
+## Autoría
+
+- **María José Mora** ([@Mora1812](https://github.com/Mora1812)): idea, diseño y desarrollo del proyecto.
+- **Jhullians Forero** ([@JhulliansForero](https://github.com/JhulliansForero)): colaborador, con apoyo en el despliegue.
